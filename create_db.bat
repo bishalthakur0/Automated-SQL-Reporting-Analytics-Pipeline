@@ -1,0 +1,1 @@
+"C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" -u root -p1234567890 -e "CREATE DATABASE IF NOT EXISTS analytics_pipeline;"
